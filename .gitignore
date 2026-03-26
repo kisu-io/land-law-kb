@@ -1,0 +1,6 @@
+node_modules/
+data/
+.env
+dashboard/node_modules/
+dashboard/.next/
+*.log

@@ -1,0 +1,20 @@
+{
+  "name": "land-law-kb",
+  "version": "1.0.0",
+  "description": "Vietnamese Land Law Knowledge Base with RAG, Dashboard, and Telegram Bot",
+  "type": "module",
+  "scripts": {
+    "crawl": "node scripts/crawl.js",
+    "embed": "node scripts/embed.js",
+    "query": "node scripts/query.js",
+    "migrate": "node scripts/migrate.js",
+    "bot": "node src/bot/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "name": "daily-crawl",
+      "schedule": "0 2 * * *",
+      "command": "node scripts/crawl.js all",
+      "description": "Thu thập văn bản mới hàng ngày lúc 2:00 SA"
+    },
+    {
+      "name": "daily-embed",
+      "schedule": "0 4 * * *",
+      "command": "node scripts/embed.js",
+      "description": "Tạo embeddings cho văn bản mới lúc 4:00 SA"
+    }
+  ]
+}
